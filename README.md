@@ -8,7 +8,7 @@ Different line formats should use polymorphism. Different alert rules should use
 
 ### 1. Sensor kind
 
-Enum sensor kind with: `TEMPERATURE`, `HUMIDITY`, `PRESSURE`
+Enum SensorKind with: `TEMPERATURE`, `HUMIDITY`, `PRESSURE`
 
 ### 2. Sensor reading
 
