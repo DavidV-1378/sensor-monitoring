@@ -4,7 +4,7 @@ from math import isfinite
 from typing import Protocol
 
 class SensorKind(Enum):
-    TEMPERATURE = "tempearture"
+    TEMPERATURE = "temperature"
     HUMIDITY = "humidity"
     PRESSURE = "pressure"
 
@@ -15,7 +15,7 @@ class SensorReading():
     value: float
     timestamp: str
 
-    def __post__init__(self) -> None:
+    def __post_init__(self) -> None:
         if not self.sensor_id.strip():
             raise ValueError("Sensor Id cannot be empty")
         if not isfinite(self.value):
